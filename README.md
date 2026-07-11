@@ -198,6 +198,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [Tailored Resume Generator](./tailored-resume-generator/) - Analyzes job descriptions and generates tailored resumes that highlight relevant experience, skills, and achievements to maximize interview chances.
 - [ship-learn-next](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/ship-learn-next) - Skill to help iterate on what to build or learn next, based on feedback loops.
 - [tapestry](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/tapestry) - Interlink and summarize related documents into knowledge networks.
+- [youtube-summary](https://github.com/veryCoolTimo/youtube-summary-skill) - Turns YouTube links into a searchable knowledge base: captions or local Whisper, timecoded summary cards with screenshots, hybrid RAG search, optional git sync. *By [@veryCoolTimo](https://github.com/veryCoolTimo)*
 
 ### Collaboration & Project Management
 
